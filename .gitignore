@@ -1,0 +1,7 @@
+nimaroma
+nimcache/
+nimble.paths
+src/*.out
+tests/tcli
+tests/tedges
+tests/tmetrics
